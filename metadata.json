@@ -1,1 +1,6 @@
-
+{
+  "name": "PY Cinema",
+  "symbol": "PY",
+  "description": "Experimental Solana Devnet token for independent cinema and film production.",
+  "image": "https://raw.githubusercontent.com/yannpielot-beep/py-cinema-token/main/PY-Cinema-logo.png"
+}
